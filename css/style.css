@@ -1,0 +1,99 @@
+body {
+  font-family: fantasy;
+  background-color: darkblue;
+}
+
+#header {
+  height: 150px;
+  text-align: center;
+}
+#headerimg {
+  height: 150px;
+}
+#glavno {
+  display: flex;
+  justify-content: center;
+}
+#glavno div {
+  position: relative;
+  margin-top: 50px;
+  width: 250px;
+  height: 150px;
+  background-size: cover;
+  border: 5px solid #fffab8;
+  text-decoration: none;
+}
+#glavno div span {
+  color: wheat;
+  position: absolute;
+  bottom: 10px;
+  font-size: 18px;
+}
+.slika1 {
+  background-image: url(../img/hagrid.jpg);
+}
+.slika2 {
+  background-image: url("../img/harry-potter.jpg");
+}
+.slika3 {
+  background-image: url("../img/hermione.jpg");
+}
+.slika4 {
+  background-image: url("../img/Ron_Weasley.jpg");
+}
+
+#glavno a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 50, 0.7);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+#glavno a:hover::before {
+  opacity: 1;
+}
+
+#info {
+  position: relative;
+}
+#hagrid {
+  display: none;
+  position: absolute;
+  left: 250px;
+  top: 10px;
+  background-color: #fffab8;
+  width: 230px;
+  padding: 5px;
+}
+#harry {
+  display: none;
+  position: absolute;
+  left: 500px;
+  top: 10px;
+  width: 230px;
+  padding: 5px;
+  background-color: #fffab8;
+}
+#hermiona {
+  display: none;
+  position: absolute;
+  top: 10px;
+  left: 770px;
+  width: 230px;
+  padding: 5px;
+  background-color: #fffab8;
+}
+
+#ron {
+  display: none;
+  position: absolute;
+  top: 10px;
+  right: 250px;
+  width: 230px;
+  padding: 5px;
+  background-color: #fffab8;
+}
